@@ -5,7 +5,12 @@ function AddTasks({ onAddTaskSubmit }) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
   return (
-    <div className="space-y-4 p-6 bg-slate-200 rounded-md shadow flex flex-col">
+    <div
+      className="space-y-4 p-6 bg-slate-200/40 backdrop-blur-sm rounded-md
+      transition-all duration-200
+      hover: border border-white/35
+flex flex-col"
+    >
       <Input
         type="text"
         placeholder="Digite o título da tarefa"
@@ -30,7 +35,10 @@ function AddTasks({ onAddTaskSubmit }) {
           setTitle("");
           setDescription("");
         }}
-        className="bg-slate-500 text-white px-4 py-2 rounded-md font-medium"
+        className="bg-[#0f001f] text-white px-4 py-2 rounded-md  hover:bg-purple-950
+      transition-all duration-200
+      hover:scale-[1.02]
+      active:scale-[0.98] font-[Rajdhani] font-extrabold"
       >
         Adicionar
       </button>

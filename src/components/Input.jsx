@@ -3,7 +3,7 @@ function Input(props) {
     <input
       type={props.type}
       placeholder={props.placeholder}
-      className="border border-slate-300 outline-slate-400 px-4 py-2 rounded-md bg-white "
+      className="border border-purple-900 outline-blue-600 px-4 py-2 rounded-md bg-white "
       value={props.value}
       onChange={props.onChange}
     ></input>

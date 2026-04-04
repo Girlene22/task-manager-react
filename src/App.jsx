@@ -55,9 +55,14 @@ function App() {
     setTasks([...tasks, newTask]);
   }
   return (
-    <div className="w-screen min-h-screen bg-slate-500 flex justify-center p-6">
+    <div
+      className="w-screen min-h-screen
+  bg-purple-950
+  flex items-center justify-center
+  p-6"
+    >
       <div className="w-125 space-y-4">
-        <Title>Gerenciador de tarefas</Title>
+        <Title>Gerenciador de Tarefas</Title>
         <AddTasks onAddTaskSubmit={onAddTaskSubmit} />
 
         <Tasks

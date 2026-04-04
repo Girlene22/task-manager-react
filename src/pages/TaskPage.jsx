@@ -10,7 +10,7 @@ function TaskPage() {
   const description = searchParams.get("description");
 
   return (
-    <div className="min-h-screen w-screen bg-slate-500 flex justify-center pt-10">
+    <div className="min-h-screen w-screen bg-purple-900 flex justify-center pt-10">
       <div className="w-125 space-y-4">
         <div className="flex items-center relative">
           <button
