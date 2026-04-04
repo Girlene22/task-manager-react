@@ -51,13 +51,13 @@ A API é utilizada apenas para simular um backend.
 Clone o repositório:
 
 ```bash
-git clone <url-do-repositorio>
+git clone (https://github.com/Girlene22/task-manager-react)
 ```
 
 Acesse a pasta do projeto:
 
 ```bash
-cd nome-do-projeto
+cd task-manager-react
 ```
 
 Instale as dependências:
